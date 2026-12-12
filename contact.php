@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/includes/functions.php';page_start('Contact'); ?><div class="panel"><h1 class="h3 fw-bold">Contact</h1><p>For this college demonstration, contact your project administrator: admin@routenest.test</p></div><?php page_end(); ?>

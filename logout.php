@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/includes/functions.php';csrf_check();if($_SERVER['REQUEST_METHOD']!=='POST'){http_response_code(405);exit('Use the sign-out form.');}$_SESSION=[];session_regenerate_id(true);flash('You are signed out.','success');go('/bus-reservation-system/');

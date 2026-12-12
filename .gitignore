@@ -1,0 +1,5 @@
+.env
+config/database.local.php
+*.log
+.vscode/
+Thumbs.db
